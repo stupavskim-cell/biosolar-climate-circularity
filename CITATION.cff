@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the associated biosolar research article and this archived release."
+title: "Beyond Conventional Roof Design: Reframing the Climate and Circularity Value of Biosolar Integration — reproducibility package"
+type: software
+authors:
+  - family-names: "Brborić"
+    given-names: "Maja"
+  - family-names: "Šunjević"
+    given-names: "Miljan"
+  - family-names: "Nakomčić-Smaragdakis"
+    given-names: "Branka"
+version: "1.0.0"
+repository-code: "https://github.com/stupavskim-cell/biosolar-climate-circularity"

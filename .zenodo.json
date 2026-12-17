@@ -1,0 +1,27 @@
+{
+  "title": "Beyond Conventional Roof Design: Reframing the Climate and Circularity Value of Biosolar Integration — reproducibility package",
+  "upload_type": "software",
+  "description": "Scenario model, PVGIS inputs, numerical outputs and figures for the Novi Sad biosolar study. MIT applies to code only; original author outputs and artwork are subject to CC BY 4.0 upon rights-holder approval; PVGIS data retain source terms. See DATA_LICENSE.md.",
+  "creators": [
+    {
+      "name": "Brborić, Maja"
+    },
+    {
+      "name": "Šunjević, Miljan"
+    },
+    {
+      "name": "Nakomčić-Smaragdakis, Branka"
+    }
+  ],
+  "keywords": [
+    "biosolar roofs",
+    "photovoltaics",
+    "circularity",
+    "carbon accounting",
+    "Monte Carlo",
+    "reproducibility",
+    "PVGIS"
+  ],
+  "access_right": "open",
+  "license": "mit"
+}
